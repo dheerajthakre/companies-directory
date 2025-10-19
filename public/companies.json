@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Aurora Tech", "location": "Bengaluru", "industry": "Software", "employees": 120, "revenue": 4.2, "founded": 2003 },
+  { "id": 2, "name": "GreenFarm", "location": "Pune", "industry": "Agritech", "employees": 45, "revenue": 1.1, "founded": 2022 },
+  { "id": 3, "name": "FinBridge", "location": "Mumbai", "industry": "Fintech", "employees": 80, "revenue": 7.5, "founded": 2000 },
+  { "id": 4, "name": "Medix Labs", "location": "Chennai", "industry": "Healthcare", "employees": 210, "revenue": 12.0, "founded": 1998 },
+  { "id": 5, "name": "Innovatech Solutions", "location": "Pune", "industry": "Software", "employees": 250, "revenue": 15.0, "founded": 2013 },
+  { "id": 6, "name": "Global Financial Group", "location": "Jaipur", "industry": "Finance", "employees": 21, "revenue": 2.0, "founded": 2023 },
+  { "id": 7, "name": "Urban Housing Developers", "location": "Delhi", "industry": "Real Estate", "employees": 200, "revenue": 18.0, "founded": 1992 },
+  { "id": 8, "name": "Zenith Marketing Agency", "location": "Chennai", "industry": "Marketing", "employees": 200, "revenue": 15.0, "founded": 1995 },
+  { "id": 9, "name": "Green Harvest Farms", "location": "Mumbai", "industry": "Agritech", "employees": 25, "revenue": 42.0, "founded": 1990 },
+  { "id": 10, "name": "MediCare Services Inc.", "location": "Bengaluru", "industry": "Healthcare", "employees": 100, "revenue": 20.0, "founded": 1999 } 
+]
